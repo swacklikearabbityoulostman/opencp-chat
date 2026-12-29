@@ -5,6 +5,7 @@ export class ChatRoom extends DurableObject {
     super(ctx, env);
   }
 
+  
   async fetch(request) {
     if (request.headers.get("Upgrade") !== "websocket") {
       return new Response("OpenCP chat room. Connect with a WebSocket.");
